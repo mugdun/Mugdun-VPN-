@@ -1,6 +1,6 @@
 YAML
 name: Build MUGDUN VPN APK
-
+run-name : MUGDUN VPN APK
 on:
   workflow_dispatch:
   push:
